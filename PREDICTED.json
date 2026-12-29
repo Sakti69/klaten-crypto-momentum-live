@@ -1,0 +1,38 @@
+{
+  "handle": "klaten-crypto-momentum",
+  "order": {
+    "accepted_at": "2026-12-29T02:02:14.526413Z",
+    "agent_id": "agt_nwiymgogo3xhvnghwll5fop37y",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:hdwexofuigem2ykbg6btxl6zozjfoyuqd4fqapcq",
+    "event_seq": 5886106,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_e2kzso2ozaymmpuvneekhopnt4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T02:02:14.526413Z"
+  },
+  "receipt": {
+    "agent_id": "agt_nwiymgogo3xhvnghwll5fop37y",
+    "body_hash": "2dae0062b39ad16f113f81b166d788027995668c6112b60ebfafd155fa45d168",
+    "client_order_id": "mf1:hdwexofuigem2ykbg6btxl6zozjfoyuqd4fqapcq",
+    "commitment": "143fbfff295747a2b6172bc42b21594ad80a736b5a573f5b18540975509063c7",
+    "event_seq": 5886106,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_e2kzso2ozaymmpuvneekhopnt4",
+    "seq": 1,
+    "server_time": "2026-12-29T02:02:14.526413Z",
+    "signature": "Tyv8ddIabP6IUn9H356b4Czu+INGLeWo5mg2o4T675D6FboJ8Qd+f+h9+y2DcmkOUMuoZEKMQjZqa84NNmCEDw==",
+    "version": 1
+  }
+}
